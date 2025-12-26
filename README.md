@@ -1,0 +1,1 @@
+This project is made with JavaScript and Canvas, and each element in the game is actually an object in JavaScript.
